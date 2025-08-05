@@ -1,2 +1,3 @@
 # InternProjects
-Showcase of past intern projects 
+
+Showcase of past intern projects

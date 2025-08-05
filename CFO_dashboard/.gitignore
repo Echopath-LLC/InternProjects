@@ -1,0 +1,11 @@
+.idea/
+.venv/
+main/__pycache__/
+_internal/
+input_folder/
+output/
+*.exe
+*.zip
+reset.ps1
+run.bat
+.history/
